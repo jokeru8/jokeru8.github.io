@@ -29,6 +29,10 @@ redirect_from:
 
 <table class="education-table news-table">
   <tr>
+    <td>2026.11</td>
+    <td>Ego-CEVR 登上 <strong>具身智能之心</strong></td>
+  </tr>
+  <tr>
     <td>2026.9</td>
     <td>ELAN4D 被 <strong>CoRL 2026</strong> 录用</td>
   </tr>
@@ -87,14 +91,15 @@ redirect_from:
       <span class="internship-entry__role">数据闭环算法实习生</span>
     </div>
     <ul class="internship-entry__work">
-      <li><strong>Ego-CEVR 数据闭环验证：</strong>参与万小时预训练、千小时中训练，负责分层学习模块设计。</li>
-      <li><strong>快递包裹分拣：</strong>参与百小时级真机后训练及策略部署，验证真实场景中的操作效果。</li>
+      <li><strong>Ego 数据预训练：</strong>参与搭建 Ego 视频清洗、切分、标注与质检管线，为万小时预训练和千小时中训练提供数据支持；负责分层表征模块设计，相关工作形成 Ego-CEVR。</li>
+      <li><strong>百万小时级 HandPose 标注与质检交付：</strong>开展 HandPose 标注数据的批量处理与交付，将定制化数据质量要求转化为自动化质检算子和检查规则。</li>
+      <li><strong>快递包裹分拣：</strong>基于预训练模型开展百小时级强化学习后训练，完成五指灵巧手真机部署与场景验证，分拣效率达 <strong>400 件/小时</strong>，成功率 <strong>90%</strong>。</li>
     </ul>
   </div>
 </article>
 
 <article class="entry-block internship-entry">
-  <span class="internship-entry__date">2026.6–2026.9</span>
+  <span class="internship-entry__date">2026.4–2026.9</span>
   <div class="internship-entry__content">
     <div class="internship-entry__headline">
       <h3 class="internship-entry__org">SotaBot 索塔无界</h3>
@@ -103,20 +108,6 @@ redirect_from:
     <ul class="internship-entry__work">
       <li><strong>RealRobot-100：</strong>搭建真机 DAgger 框架，支持无本体后训练、在线纠偏与异步推理。</li>
       <li><strong>Robo-Annotate：</strong>开发具身数据半自动标注引擎，构建自动标注与人工复核流程。</li>
-    </ul>
-  </div>
-</article>
-
-<article class="entry-block internship-entry">
-  <span class="internship-entry__date">2026.3–2026.6</span>
-  <div class="internship-entry__content">
-    <div class="internship-entry__headline">
-      <h3 class="internship-entry__org">iData研究院</h3>
-      <span class="internship-entry__role">具身智能算法实习生</span>
-    </div>
-    <ul class="internship-entry__work">
-      <li><strong>ICRA AgiBot World Challenge：</strong>设计 MoE 任务专家策略，团队取得第 5 名（77 支队伍）。</li>
-      <li><strong>OpenClaw 机械臂：</strong>集成感知、任务规划与执行模块，构建自然语言驱动的长程操作闭环。</li>
     </ul>
   </div>
 </article>
@@ -143,7 +134,7 @@ redirect_from:
 
 ### EMERGE-Policy: A Robot Mind Emerges Beyond a Single Policy｜在投｜机器之心
 
-面向端到端方法难以处理长程任务的问题，建立统一的功能型 Skill 接口。代码开源至 [GitHub](https://github.com/EMERGE-Policy/EMERGE-Policy)（**300+ stars**）。
+面向端到端方法难以处理长程任务的问题，建立统一的功能型 Skill 接口。代码开源至 [GitHub](https://github.com/EMERGE-Policy/EMERGE-Policy)（**400+ stars**）。
 - 将 VLA、World Model、Verifier 和运动原语分别抽象为 Operational、Imagination 与 Evaluation Skills，实现不同模型和控制后端的即插即用式组合。
 - 设计分层上下文与 Token-Aware 记忆机制，由 Perception、Verification、Monitor Sub Agents 在隔离上下文中异步处理密集信息。
 - 引入基于 World Model 的「想象—评估—执行」技能闭环，生成并评估候选动作及未来状态，在各个 benchmark 上取得最好效果。
