@@ -106,8 +106,9 @@ redirect_from:
       <span class="internship-entry__role">世界模型算法实习生</span>
     </div>
     <ul class="internship-entry__work">
-      <li><strong>RealRobot-100：</strong>搭建真机 DAgger 框架，支持无本体后训练、在线纠偏与异步推理。</li>
-      <li><strong>Robo-Annotate：</strong>开发具身数据半自动标注引擎，构建自动标注与人工复核流程。</li>
+      <li><strong>模型后训练：</strong>搭建 RealRobot-100 真机 DAgger 后训练框架，集成在线强化学习能力，打通数据采集、在线纠偏与策略更新闭环，支持仅使用 UMI 数据进行后训练。</li>
+      <li><strong>多平台真机部署：</strong>完成天机 Marvin、智元 G2 和 Piper 六自由度机械臂的平台适配，支持三类机器人的异步推理与 RTC 动作平滑部署。</li>
+      <li><strong>具身数据半自动标注：</strong>基于 Qwen3.8-27B 实现批量自动标注，开发 Robo-Annotate 半自动标注平台，形成标注生成、人工复核与结果校验的完整流程。</li>
     </ul>
   </div>
 </article>
