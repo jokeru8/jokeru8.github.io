@@ -121,7 +121,7 @@ redirect_from:
 
 <article class="entry-block" markdown="1">
 
-### Ego-CEVR: Learning Cross-Embodiment Visual Representations from Ego Videos｜在投
+### Ego-CEVR: Learning Cross-Embodiment Visual Representations from Ego Videos｜在投｜具身智能之心
 
 针对人类第一视角视频缺少机器人动作标注、跨本体迁移难以兼顾任务理解与精细控制的问题，提出分层视觉表征框架。
 - 通过人类第一视角及机器人头部视角视频的未来预测学习全局任务表征，利用真机示教中的腕部视角与动作监督学习局部交互表征，并将两类表征接入动作策略。
